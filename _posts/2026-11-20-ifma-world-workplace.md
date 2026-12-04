@@ -5,18 +5,22 @@ date: 2026-11-20 00:00:00-0600
 description: Reflections on attending IFMA World Workplace 2026 in Anaheim, California — receiving the George Graves Scholarship, competing in the Ignite competition, and connecting with professionals shaping the future of facility management.
 tags: [conference, IFMA, scholarship, networking, facility-management]
 categories: [conferences]
-thumbnail: assets/img/blog/ifma2026/1-big-screen.jpg
+thumbnail: assets/img/blog/ifma2026/8-stage-ceremony.jpg
 ---
 
 Grateful for the opportunity to attend **IFMA World Workplace 2026** in Anaheim, California — one of the premier global gatherings at the intersection of facility management, sustainable infrastructure, and the future of the built environment.
-
-{% include figure.liquid loading="eager" path="assets/img/blog/ifma2026/1-big-screen.jpg" class="img-fluid rounded z-depth-1" alt="Olubunmi Ogunleye featured on the main stage screen at IFMA World Workplace 2026 receiving the George Graves Scholarship" caption="Honored to be recognized on the main stage at IFMA World Workplace 2026 — receiving the George Graves Scholarship through the IFMA Foundation." %}
 
 ## Scholarship Recognition
 
 It was a humbling moment to be featured on the main stage as a recipient of the **George Graves Scholarship** and the **IFMA Houston Chapter Scholarship**, both awarded through the [IFMA Foundation](https://www.ifmafoundation.org/). I am deeply grateful to these organizations for their generous support and investment in the next generation of professionals.
 
-{% include figure.liquid loading="eager" path="assets/img/blog/ifma2026/2-certificate.jpg" class="img-fluid rounded z-depth-1" alt="Scholarship award ceremony with certificate" caption="Scholarship awardees at IFMA World Workplace 2026." %}
+{% include figure.liquid loading="eager" path="assets/img/blog/ifma2026/8-stage-ceremony.jpg" class="img-fluid rounded z-depth-1" alt="Olubunmi Ogunleye on the main stage screen at IFMA World Workplace 2026 receiving the George Graves Scholarship" caption="Honored to be recognized on the main stage at IFMA World Workplace 2026 — receiving the George Graves Scholarship through the IFMA Foundation." %}
+
+{% include figure.liquid loading="eager" path="assets/img/blog/ifma2026/9-stage-ceremony2.jpg" class="img-fluid rounded z-depth-1" alt="Scholarship award ceremony on stage at IFMA World Workplace 2026" caption="On stage receiving the George Graves Scholarship — IFMA Houston Chapter and IFMA Foundation." %}
+
+This recognition was also shared by the [UH Cullen College of Engineering](https://www.linkedin.com/posts/university-of-houston-cullen-college-of-engineering_academic-excellence-leadership-industry-activity-7534301116759724033-OAMP), who noted: *"Academic excellence. Leadership. Industry impact."*
+
+{% include figure.liquid loading="eager" path="assets/img/blog/ifma2026/2-certificate.jpg" class="img-fluid rounded z-depth-1" alt="Scholarship awardees at IFMA World Workplace 2026" caption="Scholarship awardees at IFMA World Workplace 2026." %}
 
 ## Ignite Competition
 
